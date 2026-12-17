@@ -1,0 +1,74 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Pearl Watch",
+    "slug": "pearl-watch",
+    "genre": "utility",
+    "seed": 555526262,
+    "os_target": "windows",
+    "edition": "python-desktop",
+    "language": "python",
+    "components": {
+      "core": {
+        "slot": "core",
+        "id": "dir_organizer",
+        "name": "Directory Organizer",
+        "desc": "Classify files by extension"
+      },
+      "pipeline": {
+        "slot": "pipeline",
+        "id": "report_export",
+        "name": "JSON Report Exporter",
+        "desc": "Emit structured execution summaries"
+      },
+      "style": {
+        "slot": "style",
+        "id": "compact",
+        "name": "Compact",
+        "desc": "Dense layout for people who like to see more",
+        "extra": {
+          "font": "system-ui, -apple-system, \"Segoe UI\", sans-serif",
+          "pad": "8px",
+          "radius": "6px",
+          "weight": "600"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "cobalt_ops",
+        "name": "Cobalt Ops",
+        "desc": "Blue on deep navy",
+        "extra": {
+          "accent": "#60A5FA",
+          "bg": "#0B1120",
+          "danger": "#FB923C",
+          "text": "#E0ECFF"
+        }
+      }
+    },
+    "params": {
+      "hue_shift": 10,
+      "name_max": 24,
+      "notes_limit": 20,
+      "poll_ticks": 4,
+      "tone_shift": -1
+    },
+    "description": "Pearl Watch is a small tool built in Rust for one job: Directory Organizer. Results go through JSON Report Exporter, and nothing on disk changes until you tick the box or pass --apply. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+  },
+  "fingerprint": "392f500216c1a764b9ca0eeb2caaf924c9a4dc7fafd6f455fc6a3a5b03b1db90",
+  "files": [
+    "pyproject.toml",
+    "main.py",
+    "pearl_watch/__init__.py",
+    "pearl_watch/__main__.py",
+    "pearl_watch/core.py",
+    "pearl_watch/ui.py",
+    "tests/test_core.py",
+    "README.md",
+    ".gitignore",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
